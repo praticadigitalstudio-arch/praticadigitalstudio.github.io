@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+
+  <title>Prática Digital</title>
+
+  <path
+    d="M30 12 H65
+       C91 12 97 31 85 49
+       C77 61 63 66 43 66
+       L36 88 H12 Z
+       M46 31 L40 48 H60
+       C71 48 77 31 63 31 Z"
+    fill="#23483B"
+    fill-rule="evenodd"/>
+
+  <path
+    d="M12 88 L20 65
+       C32 53 54 60 72 44
+       C63 64 45 68 30 73
+       L25 88 Z"
+    fill="#A8BBA2"/>
+
+</svg>
