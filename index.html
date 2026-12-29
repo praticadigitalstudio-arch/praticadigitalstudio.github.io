@@ -8,12 +8,7 @@
 <link rel="icon" href="imagens/simbolo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
-<style>
-#portfolio .projetos-grid {grid-template-columns: repeat(2,minmax(0,1fr));}
-#portfolio .projetos-grid article {display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
-#portfolio .projetos-grid article .botao {margin-top:auto;white-space:normal;text-align:center;}
-@media(max-width:650px){#portfolio .projetos-grid{grid-template-columns:1fr;}}
-</style>
+<style> #portfolio .projetos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px} #portfolio .projetos-grid article{padding:0;overflow:hidden;background-image:none;display:flex;flex-direction:column} #portfolio .projetos-grid article::before{display:none} #portfolio .capa-produto{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;height:auto} #portfolio .produto-conteudo{padding:24px;flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:12px} #portfolio .produto-conteudo .botao{margin-top:auto} @media(max-width:700px){#portfolio .projetos-grid{grid-template-columns:1fr}} </style>
 </head>
 <body>
 <header class="cabecalho">
@@ -37,12 +32,7 @@
 <article><h3>Catálogos digitais</h3><p>Apresente seus produtos e serviços de forma organizada.</p></article>
 <article><h3>Agendas digitais</h3><p>Organize compromissos e atendimentos.</p></article>
 </div></div></section>
-<section class="portfolio secao" id="portfolio"><p class="sobretitulo">Laboratório digital</p><h2>Conheça nossas soluções na prática.</h2><p>Experimente nossas demonstrações interativas e descubra o que podemos desenvolver para você.</p><div class="projetos-grid">
-<article><h3>Convite Digital Interativo</h3><p>Convites personalizados com programação e confirmação de presença.</p><a class="botao secundario" href="convite-demo.html" target="_blank" rel="noopener noreferrer">Experimentar demonstração ↗</a></article>
-<article><h3>Estúdio de Fundos Animados</h3><p>Crie fundos animados para vídeos e apresentações.</p><a class="botao secundario" href="estudio-fundos-demo.html" target="_blank" rel="noopener noreferrer">Experimentar demonstração ↗</a></article>
-<article><h3>Prática Mosaico</h3><p>Transforme fotografias em mosaicos e homenagens audiovisuais.</p><a class="botao secundario" href="pratica-mosaico-demo.html" target="_blank" rel="noopener noreferrer">Experimentar demonstração ↗</a></article>
-<article><h3>Prática Notas</h3><p>Experimente a importação automática de notas em uma turma fictícia.</p><a class="botao secundario" href="pratica-notas-demo.html" target="_blank" rel="noopener noreferrer">Experimentar demonstração ↗</a></article>
-</div></section>
+<section class="portfolio secao" id="portfolio"><p class="sobretitulo">Laboratório digital</p><h2>Conheça nossas soluções na prática.</h2><p>Experimente nossas ferramentas e descubra o que podemos desenvolver para você.</p><div class="projetos-grid"><article><img class="capa-produto" src="capa-convite.webp" alt="Ilustração de Convite Digital Interativo" loading="lazy"><div class="produto-conteudo"><h3>Convite Digital Interativo</h3><p>Convites personalizados com programação e confirmação de presença.</p><a class="botao primario" href="convite-demo.html" target="_blank" rel="noopener">Experimentar demonstração</a></div></article><article><img class="capa-produto" src="capa-fundos.webp" alt="Ilustração de Estúdio de Fundos Animados" loading="lazy"><div class="produto-conteudo"><h3>Estúdio de Fundos Animados</h3><p>Criação de fundos personalizados para apresentações e vídeos.</p><a class="botao primario" href="estudio-fundos-demo.html" target="_blank" rel="noopener">Experimentar demonstração</a></div></article><article><img class="capa-produto" src="capa-mosaico.webp" alt="Ilustração de Prática Mosaico" loading="lazy"><div class="produto-conteudo"><h3>Prática Mosaico</h3><p>Fotomosaicos e homenagens audiovisuais.</p><a class="botao primario" href="pratica-mosaico-demo.html" target="_blank" rel="noopener">Experimentar demonstração</a></div></article><article><img class="capa-produto" src="capa-notas.webp" alt="Ilustração de Prática Notas" loading="lazy"><div class="produto-conteudo"><h3>Prática Notas</h3><p>Automação de tarefas educacionais e importação de notas.</p><a class="botao primario" href="pratica-notas-demo.html" target="_blank" rel="noopener">Experimentar demonstração</a></div></article></div></section>
 <section class="sobre secao" id="sobre"><p class="sobretitulo">Quem somos</p><h2>Tecnologia que simplifica sua rotina.</h2><p>A Prática Digital é um estúdio de desenvolvimento dedicado a transformar necessidades reais em soluções digitais acessíveis e personalizadas.</p><h3>Como trabalhamos</h3><ol class="processo"><li>Entendemos sua necessidade.</li><li>Planejamos a solução.</li><li>Desenvolvemos e testamos.</li><li>Entregamos e orientamos.</li></ol></section>
 <section class="contato secao" id="contato"><h2>Vamos transformar sua ideia em realidade?</h2><p>Nosso canal de atendimento está em preparação. Em breve você poderá solicitar seu orçamento.</p></section>
 </main>
